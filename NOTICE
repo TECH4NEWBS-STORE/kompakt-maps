@@ -38,3 +38,14 @@ To respect the work of all project contributors and to comply with license attri
 this notice should appear in user-visible locations, such as the product’s “About” and “Main Menu” screens.
 
 For white-label use cases, please contact us at `legal@organicmaps.app`.
+
+----------------------------------------------------------------------------------------------------
+Kompakt Maps
+
+This repository is Kompakt Maps, an unofficial e-ink build of Organic Maps maintained by TECH4NEWBS
+(https://github.com/TECH4NEWBS-STORE/kompakt-maps). It is not affiliated with or endorsed by the
+Organic Maps project. "Organic Maps" and its logo are the Organic Maps project's brand and are used
+here only to credit the original work.
+
+Kompakt Maps modifications: Copyright 2026 TECH4NEWBS, licensed under the Apache License, Version 2.0,
+the same license as Organic Maps. The modified files are listed in kompakt/CHANGES.md.

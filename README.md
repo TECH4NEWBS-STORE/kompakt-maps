@@ -16,8 +16,10 @@ an e-ink screen.
 ![Street level](kompakt/screenshots/compare-z17.png)
 ![Neighbourhood](kompakt/screenshots/compare-z14.png)
 ![City overview](kompakt/screenshots/compare-z11.png)
+![Map buttons, route planning and About screen](kompakt/screenshots/app.png)
 
-*Left: stock Organic Maps. Right: Kompakt Maps. The screenshots come from an emulator at the
+*Top three: stock Organic Maps (left) and Kompakt Maps (right). Bottom: Kompakt Maps map
+buttons, route planning and About screen. The screenshots come from an emulator at the
 Kompakt's resolution, converted to 16 gray levels the way an e-ink screen shows them.*
 
 ## What's different from Organic Maps

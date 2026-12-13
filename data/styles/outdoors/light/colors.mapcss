@@ -32,12 +32,12 @@
 /* 5.ROADS */
 /* 5.1 All roads */
 
-@cycleway: #534DEB; /* slightly darker than in main */
+@cycleway: #333333; /* slightly darker than in main */
 
-@construction: #ABAB9A;
+@construction: #AAAAAA;
 
 /* 5.5 Transport */
 
-@railway: #818071;
-@railway_dark: #767566;
-@railway_dash: #F5F5F5;
+@railway: #555555;
+@railway_dark: #444444;
+@railway_dash: #FFFFFF;

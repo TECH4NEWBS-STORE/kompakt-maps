@@ -1,0 +1,72 @@
+/* ~~~~ E-INK: ROAD OUTLINES ~~~~
+   Prepended to Roads.mapcss by eink/patch_styles.py.
+   The stock light style tells roads apart from the land by colour alone, which disappears in
+   greyscale. Give every drivable road a black outline instead. Rules later in Roads.mapcss
+   (tunnels, bridges) set their own casing and override this.
+*/
+
+/* City-wide zooms: only main roads get outlines, to keep the overview uncluttered. */
+line|z11-12[highway=motorway],
+line|z11-12[highway=motorway_link],
+line|z11-12[highway=trunk],
+line|z11-12[highway=trunk_link],
+line|z11-12[highway=primary],
+line|z11-12[highway=primary_link],
+line|z11-12[highway=secondary],
+line|z11-12[highway=secondary_link]
+{casing-width: 0.4; casing-color: #000000; casing-opacity: 1;}
+
+line|z13[highway=motorway],
+line|z13[highway=motorway_link],
+line|z13[highway=trunk],
+line|z13[highway=trunk_link],
+line|z13[highway=primary],
+line|z13[highway=primary_link],
+line|z13[highway=secondary],
+line|z13[highway=secondary_link],
+line|z13[highway=tertiary],
+line|z13[highway=tertiary_link],
+line|z13[highway=unclassified],
+line|z13[highway=residential],
+line|z13[highway=road],
+line|z13[highway=living_street]
+{casing-width: 0.4; casing-color: #000000; casing-opacity: 1;}
+
+line|z14-16[highway=motorway],
+line|z14-16[highway=motorway_link],
+line|z14-16[highway=trunk],
+line|z14-16[highway=trunk_link],
+line|z14-16[highway=primary],
+line|z14-16[highway=primary_link],
+line|z14-16[highway=secondary],
+line|z14-16[highway=secondary_link],
+line|z14-16[highway=tertiary],
+line|z14-16[highway=tertiary_link],
+line|z14-16[highway=unclassified],
+line|z14-16[highway=residential],
+line|z14-16[highway=road],
+line|z14-16[highway=living_street],
+line|z15-16[highway=service],
+line|z15-16[highway=pedestrian]
+{casing-width: 0.6; casing-color: #000000; casing-opacity: 1;}
+
+line|z17-[highway=motorway],
+line|z17-[highway=motorway_link],
+line|z17-[highway=trunk],
+line|z17-[highway=trunk_link],
+line|z17-[highway=primary],
+line|z17-[highway=primary_link],
+line|z17-[highway=secondary],
+line|z17-[highway=secondary_link],
+line|z17-[highway=tertiary],
+line|z17-[highway=tertiary_link],
+line|z17-[highway=unclassified],
+line|z17-[highway=residential],
+line|z17-[highway=road],
+line|z17-[highway=living_street],
+line|z17-[highway=service],
+line|z17-[highway=pedestrian]
+{casing-width: 0.9; casing-color: #000000; casing-opacity: 1;}
+
+/* ~~~~ END E-INK ROAD OUTLINES ~~~~ */
+

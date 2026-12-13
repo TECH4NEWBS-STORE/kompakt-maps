@@ -1,0 +1,13 @@
+/* ~~~~ E-INK: ROAD OVERRIDES ~~~~
+   Appended to Roads.mapcss by eink/patch_styles.py, so these win over the stock rules.
+*/
+
+/* City-wide zooms: minor roads have a white fill and no outline there, which would vanish on
+   the white background. Draw them as thin grey lines instead. */
+line|z11-12[highway=tertiary],
+line|z11-12[highway=tertiary_link],
+line|z11-12[highway=unclassified],
+line|z12[highway=residential],
+line|z12[highway=road],
+line|z12[highway=living_street]
+{color: #AAAAAA;}

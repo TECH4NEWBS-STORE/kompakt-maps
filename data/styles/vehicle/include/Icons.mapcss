@@ -34,7 +34,7 @@ node|z12-[boundary=protected_area],
 area|z12-[boundary=protected_area],
 node|z12-[leisure=nature_reserve],
 area|z12-[leisure=nature_reserve]
-{text: name;text-color: @park_label;text-halo-opacity: 0.75;text-halo-color: @label_halo_light;text-halo-radius:0.4;}
+{text: name;text-color: @park_label;text-halo-opacity: 1;text-halo-color: @label_halo_light;text-halo-radius:0.4;}
 
 
 node|z14-[highway=ford]
@@ -59,7 +59,7 @@ node|z12-13[boundary=protected_area],
 area|z12-13[boundary=protected_area],
 node|z12-13[leisure=nature_reserve],
 area|z12-13[leisure=nature_reserve]
-{icon-image: nparkf-outline-s.svg;text-offset: 1;font-size: 11;icon-min-distance: 12;}
+{icon-image: nparkf-outline-s.svg;text-offset: 1;font-size: 13;icon-min-distance: 12;}
 node|z14[landuse=forest][name],
 area|z14[landuse=forest][name],
 node|z14[boundary=national_park],
@@ -68,7 +68,7 @@ node|z14[boundary=protected_area],
 area|z14[boundary=protected_area],
 node|z14[leisure=nature_reserve],
 area|z14[leisure=nature_reserve]
-{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 12.25;}
+{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 14;}
 node|z15-16[landuse=forest][name],
 area|z15-16[landuse=forest][name],
 node|z15-16[boundary=national_park],
@@ -77,7 +77,7 @@ node|z15-16[boundary=protected_area],
 area|z15-16[boundary=protected_area],
 node|z15-16[leisure=nature_reserve],
 area|z15-16[leisure=nature_reserve]
-{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 12.5;text-halo-opacity: 0.85;}
+{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 14;text-halo-opacity: 1;}
 node|z17-[landuse=forest][name],
 area|z17-[landuse=forest][name],
 node|z17-[boundary=national_park],
@@ -86,7 +86,7 @@ node|z17-[boundary=protected_area],
 area|z17-[boundary=protected_area],
 node|z17-[leisure=nature_reserve],
 area|z17-[leisure=nature_reserve]
-{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 13.75;text-halo-opacity: 0.9;}
+{icon-image: nparkf-outline-m.svg;text-offset: 1;font-size: 16;text-halo-opacity: 1;}
 
 node|z12-[landuse=forest][!name],
 area|z12-[landuse=forest][!name],
@@ -97,10 +97,10 @@ area|z12-[landuse=forest][!name],
 
 node|z13-[railway=station],
 node|z14-[railway=halt],
-{text: name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 0.6;text-halo-color: @label_halo_light;}
+{text: name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 1;text-halo-color: @label_halo_light;}
 node|z13-[railway=station]::int_name,
 node|z14-[railway=halt]::int_name,
-{text: int_name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 0.6;text-halo-color: @label_halo_light;}
+{text: int_name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 1;text-halo-color: @label_halo_light;}
 
 node|z17-[railway=tram_stop],
 area|z17-[railway=tram_stop]
@@ -113,47 +113,47 @@ area|z10-[aeroway=aerodrome][aerodrome=international],
 node|z10-[aeroway=aerodrome][aerodrome=international],
 area|z14-[aeroway=aerodrome],
 node|z14-[aeroway=aerodrome],
-{text: name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 0.7;text-halo-color: @label_halo_light;text-position: center;}
+{text: name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 1;text-halo-color: @label_halo_light;text-position: center;}
 area|z12-[aeroway=aerodrome][aerodrome=international]::int_name,
 node|z12-[aeroway=aerodrome][aerodrome=international]::int_name,
 area|z14-[aeroway=aerodrome]::int_name,
 node|z14-[aeroway=aerodrome]::int_name,
-{text: int_name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 0.7;text-halo-color: @label_halo_light;text-position: center;}
+{text: int_name;text-color: @label_dark;text-halo-radius: 1;text-halo-opacity: 1;text-halo-color: @label_halo_light;text-position: center;}
 
 /* 3.1 Train Station */
 
 /*check offset int_name*/
 
 node|z12[railway=station][!transport],
-{icon-image: train-s.svg;text-offset: 1;font-size: 11;}
+{icon-image: train-s.svg;text-offset: 1;font-size: 13;}
 node|z13[railway=station],
-{icon-image: train-m.svg;text-offset: 1;font-size: 11.75;}
+{icon-image: train-m.svg;text-offset: 1;font-size: 14;}
 node|z13[railway=station]::int_name,
-{text-offset: 1;font-size: 9;}
+{text-offset: 1;font-size: 10;}
 node|z14[railway=station],
 node|z14[railway=halt],
-{icon-image: train-m.svg;text-offset: 1;font-size: 12.25;text-halo-opacity: 0.7;}
+{icon-image: train-m.svg;text-offset: 1;font-size: 14;text-halo-opacity: 1;}
 node|z14[railway=station]::int_name,
 node|z14[railway=halt]::int_name,
-{text-offset: 1;font-size: 10;text-halo-opacity: 0.7;}
+{text-offset: 1;font-size: 12;text-halo-opacity: 1;}
 node|z15[railway=station],
 node|z15[railway=halt],
-{icon-image: train-m.svg;text-offset: 1;font-size: 12.5;text-halo-opacity: 0.8;}
+{icon-image: train-m.svg;text-offset: 1;font-size: 14;text-halo-opacity: 1;}
 node|z15[railway=station]::int_name,
 node|z15[railway=halt]::int_name,
-{text-offset: 1;font-size: 10;text-halo-opacity: 0.8;}
+{text-offset: 1;font-size: 12;text-halo-opacity: 1;}
 node|z16[railway=station],
 node|z16[railway=halt],
-{icon-image: train-m.svg;text-offset: 1;font-size: 13.75;text-halo-opacity: 0.8;}
+{icon-image: train-m.svg;text-offset: 1;font-size: 16;text-halo-opacity: 1;}
 node|z16[railway=station]::int_name,
 node|z16[railway=halt]::int_name,
-{text-offset: 1;font-size: 11;text-halo-opacity: 0.8;}
+{text-offset: 1;font-size: 13;text-halo-opacity: 1;}
 node|z17-[railway=station],
 node|z17-[railway=halt],
-{icon-image: train-m.svg;text-offset: 1;font-size: 14;text-halo-opacity: 0.9;}
+{icon-image: train-m.svg;text-offset: 1;font-size: 16;text-halo-opacity: 1;}
 node|z17-[railway=station]::int_name,
 node|z17-[railway=halt]::int_name,
-{text-offset: 1;font-size: 12;text-halo-opacity: 0.9;}
+{text-offset: 1;font-size: 14;text-halo-opacity: 1;}
 
 /* 3.2 Road Icons */
 
@@ -164,13 +164,13 @@ node|z15-[highway=traffic_signals],
 
 node|z17[railway=tram_stop],
 area|z17[railway=tram_stop]
-{icon-image: tram-m.svg;text-offset: 1;font-size: 13;text-opacity: 0;text-halo-opacity: 0;}
+{icon-image: tram-m.svg;text-offset: 1;font-size: 15;text-opacity: 0;text-halo-opacity: 1;}
 node|z17-[railway=tram_stop]::int_name,
 area|z17-[railway=tram_stop]::int_name
-{text-offset: 1;font-size: 11;text-opacity: 0; text-halo-opacity: 0;} /*check*/
+{text-offset: 1;font-size: 13;text-opacity: 0; text-halo-opacity: 1;} /*check*/
 node|z18-[railway=tram_stop],
 area|z18-[railway=tram_stop]
-{icon-image: tram-m.svg;text-offset: 1;font-size: 13;text-opacity: 0; text-halo-opacity: 0;}
+{icon-image: tram-m.svg;text-offset: 1;font-size: 15;text-opacity: 0; text-halo-opacity: 1;}
 
 /* 3.4 Bus Station */
 
@@ -188,21 +188,21 @@ node|z7-9[aeroway=aerodrome][aerodrome=international],
 
 area|z10[aeroway=aerodrome][aerodrome=international],
 node|z10[aeroway=aerodrome][aerodrome=international],
-{icon-image: airport-s.svg;text-offset: 1;font-size: 10;}
+{icon-image: airport-s.svg;text-offset: 1;font-size: 12;}
 area|z11-13[aeroway=aerodrome][aerodrome=international],
 node|z11-13[aeroway=aerodrome][aerodrome=international],
-{icon-image: airport-m.svg; text-offset: 1; font-size: 11;}
+{icon-image: airport-m.svg; text-offset: 1; font-size: 13;}
 area|z14-[aeroway=aerodrome],
 node|z14-[aeroway=aerodrome]
-{icon-image: airport-m.svg;text-offset: 1;font-size: 12;}
+{icon-image: airport-m.svg;text-offset: 1;font-size: 14;}
 area|z14-[aeroway=aerodrome]::int_name,
 node|z14-[aeroway=aerodrome]::int_name,
-{font-size: 11;}
+{font-size: 13;}
 
 /*
 area|z17-[aeroway=heliport],
 node|z17-[aeroway=heliport],
-{icon-image: helipad-m.svg;text-offset: 1;font-size: 11;text: name;text-color: @poi_label;}
+{icon-image: helipad-m.svg;text-offset: 1;font-size: 13;text: name;text-color: @poi_label;}
 */
 
 /* 3.7 Aerialway */
@@ -266,7 +266,7 @@ area|z17-[amenity=arts_centre],
 node|z18-[tourism=artwork],
 node|z16-[xmas:feature=market],
 node|z16-[xmas:feature=tree],
-{text: name;text-offset: 1;font-size: 10;text-color: @poi_label;}
+{text: name;text-offset: 1;font-size: 12;text-color: @poi_label;}
 
 node|z12-14[historic=fort],
 area|z12-14[historic=fort],
@@ -277,18 +277,18 @@ node|z15[historic=fort],
 area|z15[historic=fort],
 node|z15[historic=castle],
 area|z15[historic=castle]
-{icon-image: remains-m.svg;icon-min-distance: 5;text: name;text-offset: 1;font-size: 10;text-color: @poi_label;}
+{icon-image: remains-m.svg;icon-min-distance: 5;text: name;text-offset: 1;font-size: 12;text-color: @poi_label;}
 node|z16-[historic=fort],
 area|z16-[historic=fort],
 node|z16-[historic=castle],
 area|z16-[historic=castle]
 node|z17-[historic=ruins][name],
 area|z17-[historic=ruins][name],
-{icon-image: remains-m.svg;text: name;text-offset: 1;font-size: 10;text-color: @poi_label;}
+{icon-image: remains-m.svg;text: name;text-offset: 1;font-size: 12;text-color: @poi_label;}
 
 node|z17-[historic=archaeological_site],
 area|z17-[historic=archaeological_site]
-{icon-image: archaeological-site-m.svg;text: name;text-offset: 1;font-size: 10;text-color: @poi_label;}
+{icon-image: archaeological-site-m.svg;text: name;text-offset: 1;font-size: 12;text-color: @poi_label;}
 
 node|z19-[historic=ruins][!name],
 area|z19-[historic=ruins][!name],
@@ -379,16 +379,16 @@ node|z16[historic=gallows],
 area|z16[historic=gallows],
 node|z16[historic=pillory],
 area|z16[historic=pillory]
-{icon-image: monument-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: monument-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z16[historic=ship],
 area|z16[historic=ship]
-{icon-image: historic-ship-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: historic-ship-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z16[historic=tomb],
 area|z16[historic=tomb]
-{icon-image: tomb-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: tomb-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z16[historic=wayside_shrine],
 area|z16[historic=wayside_shrine]
-{icon-image: wayside_shrine-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: wayside_shrine-m.svg;font-size: 13;icon-min-distance: 8;}
 
 node|z17-[historic=boundary_stone],
 area|z17-[historic=boundary_stone],
@@ -398,16 +398,16 @@ node|z17-[historic=gallows],
 area|z17-[historic=gallows],
 node|z17-[historic=pillory],
 area|z17-[historic=pillory],
-{icon-image: monument-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: monument-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z17-[historic=ship],
 area|z17-[historic=ship]
-{icon-image: historic-ship-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: historic-ship-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z17-[historic=tomb],
 area|z17-[historic=tomb]
-{icon-image: tomb-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: tomb-m.svg;font-size: 13;icon-min-distance: 8;}
 node|z17-[historic=wayside_shrine],
 area|z17-[historic=wayside_shrine]
-{icon-image: wayside_shrine-m.svg;font-size: 11;icon-min-distance: 8;}
+{icon-image: wayside_shrine-m.svg;font-size: 13;icon-min-distance: 8;}
 
 node|z18-[tourism=artwork]
 {icon-image: tourism-m.svg;}
@@ -415,13 +415,13 @@ node|z18-[tourism=artwork]
 /* ToDo: Make some common POIs font-size setting in range [12, 15] (copied from amenity=* below). */
 node|z16-[tourism=camp_site],
 node|z16-[tourism=caravan_site],
-{text: name; text-color: @poi_label; text-offset: 1; font-size: 12.5;}
+{text: name; text-color: @poi_label; text-offset: 1; font-size: 14;}
 node|z17-[tourism=camp_site],
 node|z17-[tourism=caravan_site],
-{font-size: 13.5;}
+{font-size: 16;}
 node|z18-[tourism=camp_site],
 node|z18-[tourism=caravan_site],
-{font-size: 14.5;}
+{font-size: 17;}
 
 node|z16-[tourism=camp_site],
 {icon-image: campsite-m.svg;}
@@ -468,68 +468,68 @@ node|z16-[amenity=pub],
 area|z16-[amenity=pub],
 node|z17-[amenity=fast_food],
 area|z17-[amenity=fast_food],
-{text: name;text-color: @poi_label;text-offset: 1;font-size: 13;}
+{text: name;text-color: @poi_label;text-offset: 1;font-size: 15;}
 
 node|z15[amenity=cafe],
 area|z15[amenity=cafe]
-{icon-image: cafe-m.svg;icon-min-distance: 3;font-size: 12.5;}
+{icon-image: cafe-m.svg;icon-min-distance: 3;font-size: 14;}
 node|z16[amenity=cafe],
 area|z16[amenity=cafe]
-{icon-image: cafe-m.svg;icon-min-distance: 10;font-size: 12.75;}
+{icon-image: cafe-m.svg;icon-min-distance: 10;font-size: 15;}
 node|z16[amenity=restaurant],
 area|z16[amenity=restaurant]
-{icon-image: restaurant-m.svg;icon-min-distance: 22;font-size: 12.75;}
+{icon-image: restaurant-m.svg;icon-min-distance: 22;font-size: 15;}
 node|z16[amenity=pub],
 area|z16[amenity=pub]
-{icon-image: pub-m.svg;icon-min-distance: 22;font-size: 12.75;}
+{icon-image: pub-m.svg;icon-min-distance: 22;font-size: 15;}
 
 node|z17[amenity=cafe],
 area|z17[amenity=cafe]
-{icon-image: cafe-m.svg;icon-min-distance: 20;font-size: 13.75;}
+{icon-image: cafe-m.svg;icon-min-distance: 20;font-size: 16;}
 node|z17[amenity=restaurant],
 area|z17[amenity=restaurant]
-{icon-image: restaurant-m.svg;icon-min-distance: 22;font-size: 13.75;}
+{icon-image: restaurant-m.svg;icon-min-distance: 22;font-size: 16;}
 node|z17[amenity=pub],
 area|z17[amenity=pub]
-{icon-image: pub-m.svg;icon-min-distance: 22;font-size: 13.75;}
+{icon-image: pub-m.svg;icon-min-distance: 22;font-size: 16;}
 node|z17[amenity=fast_food],
 area|z17[amenity=fast_food]
-{icon-image: fastfood-m.svg;icon-min-distance: 25;font-size: 13.75;}
+{icon-image: fastfood-m.svg;icon-min-distance: 25;font-size: 16;}
 
 node|z18[amenity=cafe],
 area|z18[amenity=cafe]
-{icon-image: cafe-m.svg;icon-min-distance: 25;font-size: 14.5;}
+{icon-image: cafe-m.svg;icon-min-distance: 25;font-size: 17;}
 node|z18[amenity=restaurant],
 area|z18[amenity=restaurant]
-{icon-image: restaurant-m.svg;icon-min-distance: 25;font-size: 14.5;}
+{icon-image: restaurant-m.svg;icon-min-distance: 25;font-size: 17;}
 node|z18[amenity=pub],
 area|z18[amenity=pub]
-{icon-image: pub-m.svg;icon-min-distance: 25;font-size: 14.5;}
+{icon-image: pub-m.svg;icon-min-distance: 25;font-size: 17;}
 node|z18[amenity=fast_food],
 area|z18[amenity=fast_food]
-{icon-image: fastfood-m.svg;icon-min-distance: 25;font-size: 14.5;}
+{icon-image: fastfood-m.svg;icon-min-distance: 25;font-size: 17;}
 
 node|z19-[amenity=cafe],
 area|z19-[amenity=cafe]
-{icon-image: cafe-m.svg;icon-min-distance: 35;font-size: 14.5;}
+{icon-image: cafe-m.svg;icon-min-distance: 35;font-size: 17;}
 node|z19-[amenity=restaurant],
 area|z19-[amenity=restaurant]
-{icon-image: restaurant-m.svg;icon-min-distance: 40;font-size: 14.5;}
+{icon-image: restaurant-m.svg;icon-min-distance: 40;font-size: 17;}
 node|z19-[amenity=pub],
 area|z19-[amenity=pub]
-{icon-image: pub-m.svg;icon-min-distance: 40;font-size: 14.5;}
+{icon-image: pub-m.svg;icon-min-distance: 40;font-size: 17;}
 node|z19-[amenity=fast_food],
 area|z19-[amenity=fast_food]
-{icon-image: fastfood-m.svg;icon-min-distance: 45;font-size: 14.5;}
+{icon-image: fastfood-m.svg;icon-min-distance: 45;font-size: 17;}
 
 /* 5.AMENITY (infrastructure) */
 node|z17-[amenity=place_of_worship],
 area|z17-[amenity=place_of_worship],
-{text: name;text-color: @poi_label;text-offset: 1;font-size: 10;}
+{text: name;text-color: @poi_label;text-offset: 1;font-size: 12;}
 
 node|z16-[amenity=prison],
 area|z16-[amenity=prison]
-{icon-image: prison-m.svg;text: name;text-color: @poi_label;text-offset: 1;font-size: 11;}
+{icon-image: prison-m.svg;text: name;text-color: @poi_label;text-offset: 1;font-size: 13;}
 
 /*node|z13-[leisure=stadium],
 area|z13-[leisure=stadium],*/
@@ -554,7 +554,7 @@ node|z17-[amenity=post_office],
 area|z17-[amenity=post_office],
 node|z18-[post_office=post_partner],
 area|z18-[post_office=post_partner],
-{text: name;text-color: @poi_label;text-offset: 1;font-size: 11;}
+{text: name;text-color: @poi_label;text-offset: 1;font-size: 13;}
 
 /* POI */
 
@@ -563,13 +563,13 @@ area|z18-[post_office=post_partner],
 /* 5.1 Hospital */
 
 node|z15[amenity=hospital],
-{icon-image: hospital-m.svg;icon-min-distance: 10;font-size: 12.5;}
+{icon-image: hospital-m.svg;icon-min-distance: 10;font-size: 14;}
 node|z16[amenity=hospital],
-{icon-image: hospital-m.svg;icon-min-distance: 8;font-size: 12.75;}
+{icon-image: hospital-m.svg;icon-min-distance: 8;font-size: 15;}
 node|z17[amenity=hospital],
-{icon-image: hospital-m.svg;icon-min-distance: 14;font-size: 13.75;}
+{icon-image: hospital-m.svg;icon-min-distance: 14;font-size: 16;}
 node|z18-[amenity=hospital],
-{icon-image: hospital-m.svg;font-size: 14.5;}
+{icon-image: hospital-m.svg;font-size: 17;}
 
 
 
@@ -577,19 +577,19 @@ node|z18-[amenity=hospital],
 
 area|z15-[amenity=university][name],
 node|z15-[amenity=university][name]
-{icon-image: college-m.svg;icon-min-distance: 15;font-size: 12.5;}
+{icon-image: college-m.svg;icon-min-distance: 15;font-size: 14;}
 area|z16[amenity=university][name],
 node|z16[amenity=university][name]
-{icon-min-distance: 9;font-size: 12.75;}
+{icon-min-distance: 9;font-size: 15;}
 node|z17[amenity=university][name],
 area|z17[amenity=university][name]
-{icon-min-distance: 9;font-size: 13.75;}
+{icon-min-distance: 9;font-size: 16;}
 node|z18[amenity=university][name],
 area|z18[amenity=university][name]
-{icon-min-distance: 10;font-size: 14.5;}
+{icon-min-distance: 10;font-size: 17;}
 node|z19-[amenity=university][name],
 area|z19-[amenity=university][name]
-{icon-min-distance: 0; font-size: 14.5;}
+{icon-min-distance: 0; font-size: 17;}
 
 node|z15-[amenity=university][!name]
 {text: none;}
@@ -604,58 +604,58 @@ node|z15-[amenity=university][!name]
 
 node|z16-[amenity=place_of_worship],
 area|z16-[amenity=place_of_worship]
-{icon-image: place-of-worship-m.svg;icon-min-distance: 10;font-size: 13;}
+{icon-image: place-of-worship-m.svg;icon-min-distance: 10;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=christian],
 area|z16-[amenity=place_of_worship][religion=christian]
-{icon-image: christian-m.svg;font-size: 13;}
+{icon-image: christian-m.svg;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=muslim],
 area|z16-[amenity=place_of_worship][religion=muslim]
-{icon-image: muslim-m.svg;font-size: 13;}
+{icon-image: muslim-m.svg;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=buddhist],
 area|z16-[amenity=place_of_worship][religion=buddhist]
-{icon-image: buddhist-m.svg;font-size: 13;}
+{icon-image: buddhist-m.svg;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=hindu],
 area|z16-[amenity=place_of_worship][religion=hindu]
-{icon-image: hindu-m.svg;font-size: 13;}
+{icon-image: hindu-m.svg;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=christian][denomination=mormon],
 area|z16-[amenity=place_of_worship][religion=christian][denomination=mormon],
-{icon-image: mormon-m.svg;font-size: 13;}
+{icon-image: mormon-m.svg;font-size: 15;}
 node|z16-[amenity=place_of_worship][religion=christian][denomination=jehovahs_witness],
 area|z16-[amenity=place_of_worship][religion=christian][denomination=jehovahs_witness],
-{icon-image: place-of-worship-m.svg;font-size: 13;}
+{icon-image: place-of-worship-m.svg;font-size: 15;}
 
 
 node|z18-[amenity=place_of_worship],
 area|z18-[amenity=place_of_worship]
-{icon-image: place-of-worship-m.svg;font-size: 14.5;}
+{icon-image: place-of-worship-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=christian],
 area|z18-[amenity=place_of_worship][religion=christian]
-{icon-image: christian-m.svg;font-size: 14.5;}
+{icon-image: christian-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=muslim],
 area|z18-[amenity=place_of_worship][religion=muslim]
-{icon-image: muslim-m.svg;font-size: 14.5;}
+{icon-image: muslim-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=buddhist],
 area|z18-[amenity=place_of_worship][religion=buddhist]
-{icon-image: buddhist-m.svg;font-size: 14.5;}
+{icon-image: buddhist-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=hindu],
 area|z18-[amenity=place_of_worship][religion=hindu]
-{icon-image: hindu-m.svg;font-size: 14.5;}
+{icon-image: hindu-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=christian][denomination=mormon],
 area|z18-[amenity=place_of_worship][religion=christian][denomination=mormon],
-{icon-image: mormon-m.svg;font-size: 14.5;}
+{icon-image: mormon-m.svg;font-size: 17;}
 node|z18-[amenity=place_of_worship][religion=christian][denomination=jehovahs_witness],
 area|z18-[amenity=place_of_worship][religion=christian][denomination=jehovahs_witness],
-{icon-image: place-of-worship-m.svg;font-size: 14.5;}
+{icon-image: place-of-worship-m.svg;font-size: 17;}
 
 
 /* 5.5 Others */
 
 node|z17[amenity=bank],
 area|z17[amenity=bank]
-{icon-image: bank-m.svg;font-size: 13.75; icon-min-distance: 15;}
+{icon-image: bank-m.svg;font-size: 16; icon-min-distance: 15;}
 node|z18-[amenity=bank],
 area|z18-[amenity=bank]
-{icon-image: bank-m.svg;font-size: 14.5; icon-min-distance: 10;}
+{icon-image: bank-m.svg;font-size: 17; icon-min-distance: 10;}
 
 node|z17-[building=guardhouse],
 node|z17-[office=security],
@@ -666,10 +666,10 @@ area|z17-[amenity=police],
 
 node|z17[amenity=police],
 area|z17[amenity=police],
-{font-size: 13.75; icon-min-distance: 15;}
+{font-size: 16; icon-min-distance: 15;}
 node|z18-[amenity=police],
 area|z18-[amenity=police],
-{font-size: 14.5; icon-min-distance: 10;}
+{font-size: 17; icon-min-distance: 10;}
 
 node|z12[barrier=toll_booth],
 area|z12[barrier=toll_booth],
@@ -696,7 +696,7 @@ area|z18-[barrier=lift_gate]
 
 node|z17-[amenity=vending_machine][vending=parking_tickets],
 area|z17-[amenity=vending_machine][vending=parking_tickets],
-{icon-image: parking-meter-m.svg;font-size: 13.5;}
+{icon-image: parking-meter-m.svg;font-size: 16;}
 
 node|z17-[amenity=vending_machine][vending=fuel],
 area|z17-[amenity=vending_machine][vending=fuel],
@@ -715,7 +715,7 @@ node|z18-[amenity=post_office],
 area|z18-[amenity=post_office],
 node|z18-[post_office=post_partner],
 area|z18-[post_office=post_partner],
-{font-size: 11;}
+{font-size: 13;}
 
 /* 6. SHOP */
 
@@ -726,93 +726,93 @@ area|z14-[shop=supermarket],
 node|z15-[shop=car_repair][service=tyres],
 area|z15-[shop=car_repair][service=tyres],
 node|z18-[shop=convenience],
-{text: name;text-color: @poi_label;text-offset: 1;font-size: 11.5;text-min-distance: 3;}
+{text: name;text-color: @poi_label;text-offset: 1;font-size: 13;text-min-distance: 3;}
 
 
 node|z14[shop=mall],
 area|z14[shop=mall]
-{icon-image: shop-m.svg;font-size:12.25;icon-min-distance: 5;}
+{icon-image: shop-m.svg;font-size:14;icon-min-distance: 5;}
 node|z15[shop=mall],
 area|z15[shop=mall]
-{icon-image: shop-m.svg;font-size:12.5;icon-min-distance: 6;}
+{icon-image: shop-m.svg;font-size:14;icon-min-distance: 6;}
 node|z16-17[shop=mall],
 area|z16-17[shop=mall]
-{icon-image: shop-m.svg;font-size: 13.25;icon-min-distance: 8;}
+{icon-image: shop-m.svg;font-size: 15;icon-min-distance: 8;}
 node|z18-[shop=mall],
 area|z18-[shop=mall]
-{icon-image: shop-m.svg;font-size: 14.5;icon-min-distance: 8;}
+{icon-image: shop-m.svg;font-size: 17;icon-min-distance: 8;}
 
 node|z14[shop=supermarket],
 area|z14[shop=supermarket]
-{icon-image: supermarket-m.svg;font-size:12.25;icon-min-distance: 4;}
+{icon-image: supermarket-m.svg;font-size:14;icon-min-distance: 4;}
 node|z15[shop=supermarket],
 area|z15[shop=supermarket]
-{icon-image: supermarket-m.svg;font-size:12.5;icon-min-distance: 3;}
+{icon-image: supermarket-m.svg;font-size:14;icon-min-distance: 3;}
 node|z16-17[shop=supermarket],
 area|z16-17[shop=supermarket]
-{icon-image: supermarket-m.svg;font-size: 13.25;icon-min-distance: 16;text-min-distance:6;}
+{icon-image: supermarket-m.svg;font-size: 15;icon-min-distance: 16;text-min-distance:6;}
 
 
 node|z18-[shop=supermarket],
 area|z18-[shop=supermarket]
-{icon-image: supermarket-m.svg;font-size: 14.5;icon-min-distance: 15;}
+{icon-image: supermarket-m.svg;font-size: 17;icon-min-distance: 15;}
 
 node|z17-[shop=convenience],
-{icon-image: convenience-m.svg; font-size: 13.25;}
+{icon-image: convenience-m.svg; font-size: 15;}
 node|z18-[shop=convenience],
-{font-size: 14.5;}
+{font-size: 17;}
 
 node|z15[shop=car_repair][service=tyres],
 area|z15[shop=car_repair][service=tyres]
-{icon-image: car-repair-m.svg; text-offset: 1; icon-min-distance: 20; font-size:12.5;}
+{icon-image: car-repair-m.svg; text-offset: 1; icon-min-distance: 20; font-size:14;}
 node|z16-[shop=car_repair][service=tyres],
 area|z16-[shop=car_repair][service=tyres]
-{icon-image: car-repair-m.svg; font-size: 12.75;}
+{icon-image: car-repair-m.svg; font-size: 15;}
 node|z17[shop=car_repair][service=tyres],
 area|z17[shop=car_repair][service=tyres]
-{font-size: 13.75;}
+{font-size: 16;}
 node|z18-[shop=car_repair][service=tyres],
 area|z18-[shop=car_repair][service=tyres]
-{font-size: 14.5;}
+{font-size: 17;}
 
 
 node|z17[shop=car],
 area|z17[shop=car]
-{icon-image: car_shop-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: car_shop-m.svg;icon-min-distance: 24;font-size: 16;}
 node|z17[shop=caravan],
 area|z17[shop=caravan]
-{icon-image: caravan-shop-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: caravan-shop-m.svg;icon-min-distance: 24;font-size: 16;}
 node|z17[shop=motorcycle],
 area|z17[shop=motorcycle]
-{icon-image: motorcycle_shop-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: motorcycle_shop-m.svg;icon-min-distance: 24;font-size: 16;}
 node|z17[shop=car_parts],
 area|z17[shop=car_parts]
-{icon-image: car-part-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: car-part-m.svg;icon-min-distance: 24;font-size: 16;}
 node|z17[shop=car_repair],
 area|z17[shop=car_repair]
-{icon-image: car-repair-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: car-repair-m.svg;icon-min-distance: 24;font-size: 16;}
 node|z17[amenity=vehicle_inspection],
 area|z17[amenity=vehicle_inspection],
-{icon-image: vehicle_inspection-m.svg;icon-min-distance: 24;font-size: 13.75;}
+{icon-image: vehicle_inspection-m.svg;icon-min-distance: 24;font-size: 16;}
 
 node|z18-[shop=car],
 area|z18-[shop=car]
-{icon-image: car_shop-m.svg;font-size: 14.5;}
+{icon-image: car_shop-m.svg;font-size: 17;}
 node|z18-[shop=caravan],
 area|z18-[shop=caravan]
-{icon-image: caravan-shop-m.svg;font-size: 14.5;}
+{icon-image: caravan-shop-m.svg;font-size: 17;}
 node|z18-[shop=motorcycle],
 area|z18-[shop=motorcycle]
-{icon-image: motorcycle_shop-m.svg;font-size: 14.5;}
+{icon-image: motorcycle_shop-m.svg;font-size: 17;}
 node|z18-[shop=car_parts],
 area|z18-[shop=car_parts]
-{icon-image: car-part-m.svg;font-size: 14.5;}
+{icon-image: car-part-m.svg;font-size: 17;}
 node|z18-[shop=car_repair],
 area|z18-[shop=car_repair]
-{icon-image: car-repair-m.svg;font-size: 14.5;}
+{icon-image: car-repair-m.svg;font-size: 17;}
 node|z18-[amenity=vehicle_inspection],
 area|z18-[amenity=vehicle_inspection],
-{icon-image: vehicle_inspection-m.svg;font-size: 14.5;}
+{icon-image: vehicle_inspection-m.svg;font-size: 17;}
 
 /* 7. CAR */
 
@@ -840,70 +840,70 @@ node|z18-[amenity=car_rental],
 area|z18-[amenity=car_rental],
 node|z18-[amenity=car_sharing],
 area|z18-[amenity=car_sharing]
-{text: name;text-color: @poi_label;text-offset: 1;font-size: 11;}
+{text: name;text-color: @poi_label;text-offset: 1;font-size: 13;}
 
 node|z12[amenity=fuel],
 area|z12[amenity=fuel]
 {icon-image: fuel-s.svg; text-offset: 1; icon-min-distance: 20;}
 node|z13[amenity=fuel],
 area|z13[amenity=fuel]
-{icon-image: fuel-m.svg; text-offset: 1; icon-min-distance: 20; font-size: 11.75;}
+{icon-image: fuel-m.svg; text-offset: 1; icon-min-distance: 20; font-size: 14;}
 node|z14[amenity=fuel],
 area|z14[amenity=fuel]
-{icon-image: fuel-m.svg; icon-min-distance: 20; font-size: 12.25;}
+{icon-image: fuel-m.svg; icon-min-distance: 20; font-size: 14;}
 node|z15[amenity=fuel],
 area|z15[amenity=fuel]
-{icon-image: fuel-m.svg; icon-min-distance: 20; font-size: 12.5;}
+{icon-image: fuel-m.svg; icon-min-distance: 20; font-size: 14;}
 node|z16[amenity=fuel],
 area|z16[amenity=fuel]
-{icon-image: fuel-m.svg; icon-min-distance: 10; font-size: 12.75;}
+{icon-image: fuel-m.svg; icon-min-distance: 10; font-size: 15;}
 node|z17[amenity=fuel],
 area|z17[amenity=fuel]
-{icon-image: fuel-m.svg;font-size: 13.75;}
+{icon-image: fuel-m.svg;font-size: 16;}
 node|z18-[amenity=fuel],
 area|z18-[amenity=fuel]
-{icon-image: fuel-m.svg;font-size: 14.5;}
+{icon-image: fuel-m.svg;font-size: 17;}
 
 node|z14[amenity=charging_station][motorcar?],
 area|z14[amenity=charging_station][motorcar?],
-{icon-image: charging-station-m.svg;text-offset: 1;font-size: 12.25;icon-min-distance: 20;}
+{icon-image: charging-station-m.svg;text-offset: 1;font-size: 14;icon-min-distance: 20;}
 node|z15[amenity=charging_station][motorcar?],
 area|z15[amenity=charging_station][motorcar?],
-{icon-image: charging-station-m.svg;icon-min-distance: 20;font-size: 12.5;}
+{icon-image: charging-station-m.svg;icon-min-distance: 20;font-size: 14;}
 node|z16[amenity=charging_station],
 area|z16[amenity=charging_station]
-{icon-image: charging-station-m.svg;icon-min-distance: 10;font-size: 12.75;}
+{icon-image: charging-station-m.svg;icon-min-distance: 10;font-size: 15;}
 node|z17[amenity=charging_station],
 area|z17[amenity=charging_station]
-{icon-image: charging-station-m.svg; font-size: 13.75;}
+{icon-image: charging-station-m.svg; font-size: 16;}
 node|z18-[amenity=charging_station],
 area|z18-[amenity=charging_station]
-{icon-image: charging-station-m.svg;font-size: 14.75;}
+{icon-image: charging-station-m.svg;font-size: 17;}
 
 area|z12[highway=services],
 {icon-image: car-repair-s.svg; icon-min-distance: 20;}
 area|z13-[highway=services],
-{icon-image: car-repair-m.svg; icon-min-distance: 20; font-size: 11.75;}
+{icon-image: car-repair-m.svg; icon-min-distance: 20; font-size: 14;}
 area|z14[highway=services],
-{font-size: 12.25;}
+{font-size: 14;}
 area|z14[highway=rest_area]
-{icon-image: picnic-m.svg; icon-min-distance: 10; font-size: 12.25;}
+{icon-image: picnic-m.svg; icon-min-distance: 10; font-size: 14;}
 area|z15[highway=services],
-{icon-min-distance: 10; font-size: 12.5;}
+{icon-min-distance: 10; font-size: 14;}
 area|z15-[highway=rest_area]
-{icon-image: picnic-m.svg; font-size: 12.5;}
+{icon-image: picnic-m.svg; font-size: 14;}
 area|z16[highway=services],
-{icon-min-distance: 10; font-size: 12.75;}
+{icon-min-distance: 10; font-size: 15;}
 area|z16[highway=rest_area],
-{font-size: 12.75;}
+{font-size: 15;}
 area|z17[highway=services],
-{icon-min-distance: 0; font-size: 13.75;}
+{icon-min-distance: 0; font-size: 16;}
 area|z17[highway=rest_area],
-{font-size: 13.75;}
+{font-size: 16;}
 area|z18-[highway=services],
-{icon-min-distance: 0; font-size: 14.5;}
+{icon-min-distance: 0; font-size: 17;}
 area|z18-[highway=rest_area],
-{font-size: 14.5;}
+{font-size: 17;}
 
 node|z13[highway=speed_camera]
 {icon-image: speedcam-s.svg;}
@@ -912,36 +912,36 @@ node|z14-[highway=speed_camera]
 
 node|z17[amenity=car_wash],
 area|z17[amenity=car_wash]
-{icon-image: car-wash-m.svg;font-size: 13.75;icon-min-distance: 24;}
+{icon-image: car-wash-m.svg;font-size: 16;icon-min-distance: 24;}
 node|z18-[amenity=car_wash],
 area|z18-[amenity=car_wash],
-{icon-image: car-wash-m.svg;text-offset: 1;font-size: 14.5;}
+{icon-image: car-wash-m.svg;text-offset: 1;font-size: 17;}
 
 node|z17-[amenity=toilets],
-{icon-image: toilets-m.svg; font-size: 13.75;}
+{icon-image: toilets-m.svg; font-size: 16;}
 node|z18-[amenity=toilets],
-{font-size: 14.5;}
+{font-size: 17;}
 
 node|z18-[amenity=motorcycle_rental],
-{icon-image: motorcycle_rental-m.svg; font-size: 14.5;}
+{icon-image: motorcycle_rental-m.svg; font-size: 17;}
 
 node|z18-[amenity=car_rental],
 area|z18-[amenity=car_rental]
-{icon-image: car_sharing-m.svg;text-offset: 1;font-size: 14.5;}
+{icon-image: car_sharing-m.svg;text-offset: 1;font-size: 17;}
 
 node|z18-[amenity=car_sharing],
 area|z18-[amenity=car_sharing]
-{icon-image: car_sharing-m.svg;text-offset: 1;font-size: 14.5;}
+{icon-image: car_sharing-m.svg;text-offset: 1;font-size: 17;}
 
 node|z15-[amenity=sanitary_dump_station],
 area|z15-[amenity=sanitary_dump_station],
-{icon-image: dump-station-m.svg; font-size: 12.5; icon-min-distance: 20;}
+{icon-image: dump-station-m.svg; font-size: 14; icon-min-distance: 20;}
 node|z17-[amenity=sanitary_dump_station],
 area|z17-[amenity=sanitary_dump_station]
-{font-size: 13.75; icon-min-distance: 15;}
+{font-size: 16; icon-min-distance: 15;}
 node|z18-[amenity=sanitary_dump_station],
 area|z18-[amenity=sanitary_dump_station]
-{font-size: 14.5; icon-min-distance: 10;}
+{font-size: 17; icon-min-distance: 10;}
 
 node|z18-[amenity=compressed_air],
 area|z18-[amenity=compressed_air],
@@ -958,13 +958,13 @@ node|z18-[amenity=water_point][drinking_water=not],
 
 node|z15-[amenity=parking],
 area|z15-[amenity=parking],
-{icon-image: parking-m.svg;icon-min-distance: 10;font-size: 12.5;}
+{icon-image: parking-m.svg;icon-min-distance: 10;font-size: 14;}
 node|z17[amenity=parking],
 area|z17[amenity=parking],
-{icon-min-distance: 15;font-size: 13.75;}
+{icon-min-distance: 15;font-size: 16;}
 node|z18-[amenity=parking],
 area|z18-[amenity=parking],
-{font-size: 14.5;}
+{font-size: 17;}
 
 node|z15-[amenity=parking][location=underground],
 area|z15-[amenity=parking][location=underground],
@@ -1023,13 +1023,13 @@ area|z18-[amenity=parking][parking=lane][access=private],
 
 node|z16-[amenity=parking_entrance],
 area|z16-[amenity=parking_entrance],
-{icon-image: parking_entrance-m.svg; font-size: 12.5;}
+{icon-image: parking_entrance-m.svg; font-size: 14;}
 node|z16-[amenity=parking_entrance][access=private],
 area|z16-[amenity=parking_entrance][access=private],
 {icon-image: none;}
 node|z19-[amenity=parking_entrance][access=private],
 area|z19-[amenity=parking_entrance][access=private],
-{icon-image: parking_entrance_private-m.svg; font-size: 12.5;}
+{icon-image: parking_entrance_private-m.svg; font-size: 14;}
 
 node|z17-[amenity=motorcycle_parking],
 area|z17-[amenity=motorcycle_parking],

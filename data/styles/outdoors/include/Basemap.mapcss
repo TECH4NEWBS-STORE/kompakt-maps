@@ -20,7 +20,7 @@ line|z11-[natural=strait],
 line|z12-[waterway=stream],
 line|z12-[waterway=canal],
 line|z13-[waterway=fish_pass],
-{text-color: @water_label; text-halo-opacity: 0.5; text-halo-radius: 1; text-halo-color: @label_halo_light;}
+{text-color: @water_label; text-halo-opacity: 1; text-halo-radius: 1; text-halo-color: @label_halo_light;}
 
 line|z10[waterway=river],
 {width: 1.4; opacity: 0.7;}

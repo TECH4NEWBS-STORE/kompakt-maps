@@ -18,7 +18,8 @@ public final class Constants
     public static final String MATRIX = "https://matrix.to/#/%23organicmaps:matrix.org";
     public static final String MASTODON = "https://fosstodon.org/@organicmaps";
 
-    public static final String GITHUB = "https://github.com/organicmaps/organicmaps";
+    // Kompakt Maps: source code and issue tracker of this e-ink build (upstream: github.com/organicmaps/organicmaps)
+    public static final String GITHUB = "https://github.com/TECH4NEWBS-STORE/kompakt-maps";
 
     public static final String COPYRIGHT = "file:///android_asset/copyright.html";
     public static final String FAQ = "file:///android_asset/faq.html";

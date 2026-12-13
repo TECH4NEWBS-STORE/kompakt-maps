@@ -68,7 +68,7 @@ android {
     println('Version: ' + versionName)
     println('VersionCode: ' + versionCode)
     applicationId rootProject.ext.appId
-    buildConfigField 'String', 'SUPPORT_MAIL', '"android@organicmaps.app"'
+    buildConfigField 'String', 'SUPPORT_MAIL', '""' // Kompakt Maps: no Organic Maps support inbox
     testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     // Should be customized in flavors.
     buildConfigField 'String', 'REVIEW_URL', '""'
@@ -89,7 +89,7 @@ android {
       dimension 'default'
       isDefault = true
       versionName = android.defaultConfig.versionName + '-Google'
-      buildConfigField 'String', 'SUPPORT_MAIL', '"googleplay@organicmaps.app"'
+      buildConfigField 'String', 'SUPPORT_MAIL', '""' // Kompakt Maps: no Organic Maps support inbox
       buildConfigField 'String', 'REVIEW_URL', '"market://details?id=app.organicmaps"'
     }
 
@@ -97,20 +97,20 @@ android {
       dimension 'default'
       applicationIdSuffix '.web'
       versionName = android.defaultConfig.versionName + '-Web'
-      buildConfigField 'String', 'SUPPORT_MAIL', '"apk@organicmaps.app"'
+      buildConfigField 'String', 'SUPPORT_MAIL', '""' // Kompakt Maps: no Organic Maps support inbox
     }
 
     fdroid {
       dimension 'default'
       versionName = android.defaultConfig.versionName + '-FDroid'
-      buildConfigField 'String', 'SUPPORT_MAIL', '"fdroid@organicmaps.app"'
+      buildConfigField 'String', 'SUPPORT_MAIL', '""' // Kompakt Maps: no Organic Maps support inbox
     }
 
     huawei {
       dimension 'default'
       versionName = android.defaultConfig.versionName + '-Huawei'
       versionCode = HUAWEI_VERSION_CODE_BASE + android.defaultConfig.versionCode
-      buildConfigField 'String', 'SUPPORT_MAIL', '"huawei@organicmaps.app"'
+      buildConfigField 'String', 'SUPPORT_MAIL', '""' // Kompakt Maps: no Organic Maps support inbox
       buildConfigField 'String', 'REVIEW_URL', '"appmarket://details?id=app.organicmaps"'
     }
   }

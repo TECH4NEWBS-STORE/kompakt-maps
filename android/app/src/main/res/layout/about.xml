@@ -38,6 +38,19 @@
         android:textIsSelectable="true"
         tools:text="2021.10.15-15-Google" />
 
+    <!-- Kompakt Maps: attribution to the Organic Maps Project, as its NOTICE asks -->
+    <TextView
+        android:id="@+id/kompakt_attribution"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_base"
+        android:autoLink="web"
+        android:text="@string/kompakt_about_attribution"
+        android:textAlignment="center"
+        android:textAppearance="@style/MwmTextAppearance.Body2"
+        android:textColor="?android:textColorPrimary" />
+
+
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

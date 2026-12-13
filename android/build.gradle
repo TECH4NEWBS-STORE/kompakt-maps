@@ -37,7 +37,8 @@ rootProject.ext {
     def ver = getVersion()
     versionCode = ver.V1
     versionName = ver.V2
-    appId = 'app.organicmaps'
+    // Kompakt Maps: own application id, so it installs next to Organic Maps and never replaces it.
+    appId = 'io.github.tech4newbs_store.kompaktmaps'
     CI = System.getenv("CI") != null
 }
 

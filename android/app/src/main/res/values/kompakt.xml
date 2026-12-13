@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kompakt Maps: fork-specific strings (English only). -->
+<resources>
+  <string name="kompakt_about_attribution" translatable="false">Kompakt Maps is an unofficial e-ink build of Organic Maps, made for the Mudita Kompakt and other e-ink phones. It is not affiliated with or endorsed by the Organic Maps project.\n\nBased on the Organic Maps Project: https://organicmaps.app\nKompakt Maps source code and issues: https://github.com/TECH4NEWBS-STORE/kompakt-maps</string>
+</resources>

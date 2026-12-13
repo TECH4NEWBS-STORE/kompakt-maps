@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kompakt Maps logo: a plain map pin, designed for high contrast on e-ink screens. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <path
+      android:fillColor="#FF000000"
+      android:fillType="evenOdd"
+      android:pathData="M54,24 C41.85,24 32,33.85 32,46 C32,61.5 54,84 54,84 C54,84 76,61.5 76,46 C76,33.85 66.15,24 54,24 Z M54,37 A9,9 0 1,0 54.001,37 Z" />
+</vector>

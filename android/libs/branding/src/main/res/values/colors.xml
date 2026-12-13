@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <color name="logo">#006C35</color>
+  <!-- Kompakt Maps: black logo / white icon background for e-ink -->
+  <color name="logo">#FF000000</color>
 
-  <color name="base_accent">#FF249CF2</color>
+  <color name="base_accent">#FF000000</color>
 </resources>

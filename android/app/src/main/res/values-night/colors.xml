@@ -59,4 +59,14 @@
   <color name="widget_text_primary">@color/white_primary</color>
   <color name="widget_text_secondary">@color/white_secondary</color>
 
+  <!-- Kompakt Maps: keep upstream values at night for colours changed in values/colors.xml -->
+  <color name="text_dark">@color/black_primary</color>
+  <color name="text_dark_subtitle">@color/black_secondary</color>
+  <color name="text_dark_hint">@color/black_38</color>
+  <color name="base_accent_transparent">#1E249CF2</color>
+  <color name="light_green">#2D8953</color>
+  <color name="nav_lane_arrow_inactive">@color/black_20</color>
+  <!-- Kompakt Maps: night map buttons stay as upstream -->
+  <color name="eink_map_button_bg">@color/bg_menu</color>
+  <color name="eink_map_button_icon">#FFFFFFFF</color>
 </resources>

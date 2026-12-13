@@ -38,7 +38,7 @@
     <item name="colorBtnHighlight">@color/white_38</item>
     <item name="panel">@color/bg_panel</item>
     <item name="colorLogo">@color/bg_primary</item>
-    <item name="iconTint">@color/black_54</item>
+    <item name="iconTint">@color/icon_tint</item>
     <item name="iconTintDisabled">@color/black_12</item>
     <item name="iconTintActive">@color/yellow</item>
     <item name="iconTintLight">@color/icon_tint_light</item>

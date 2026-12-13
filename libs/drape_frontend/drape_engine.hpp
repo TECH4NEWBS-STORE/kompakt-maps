@@ -2,6 +2,7 @@
 
 #include "traffic/traffic_info.hpp"
 
+#include "drape_frontend/animation_constants.hpp"
 #include "drape_frontend/backend_renderer.hpp"
 #include "drape_frontend/custom_features_context.hpp"
 #include "drape_frontend/drape_engine_params.hpp"
@@ -327,7 +328,7 @@ private:
   gui::TWidgetsLayoutInfo m_widgetsLayout;
 
   bool m_choosePositionMode = false;
-  bool m_kineticScrollEnabled = true;
+  bool m_kineticScrollEnabled = kKineticScrollDefault;
 
   std::atomic<dp::DrapeID> m_drapeIdGenerator = 0;
 

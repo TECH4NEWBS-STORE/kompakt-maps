@@ -1,6 +1,7 @@
 #pragma once
 
 #include "drape_frontend/animation/arrow_animation.hpp"
+#include "drape_frontend/animation_constants.hpp"
 #include "drape_frontend/kinetic_scroller.hpp"
 #include "drape_frontend/navigator.hpp"
 
@@ -550,6 +551,6 @@ private:
 
   KineticScroller m_scroller;
   AnimationClock::time_point m_flingBlockedUntil{};
-  bool m_kineticScrollEnabled = true;
+  bool m_kineticScrollEnabled = kKineticScrollDefault;
 };
 }  // namespace df

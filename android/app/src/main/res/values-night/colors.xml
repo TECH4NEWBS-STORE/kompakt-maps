@@ -14,6 +14,8 @@
   <!-- Backgrounds -->
   <color name="bg_window">#FF32363A</color>
   <color name="bg_primary">#1E2226</color>
+  <color name="bg_splash">@color/bg_primary</color>
+  <bool name="splash_light_bars">false</bool>
   <color name="bg_cards">#FF3C4044</color>
   <color name="bg_panel">@color/bg_window</color>
   <color name="notes_fade_start">#003C4044</color>

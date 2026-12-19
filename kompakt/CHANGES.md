@@ -35,6 +35,8 @@ are in the git history of the `kompakt` branch.
 - `android/app/src/main/res/values/styles.xml`: on-map buttons are solid light gray with black
   icons.
 - `android/app/src/main/res/values/themes-base.xml`: darker icon tint.
+- `android/app/src/main/res/values/themes.xml`,
+  `android/app/src/main/res/layout/activity_splash.xml`: white opening screen with a black logo.
 
 ## Name, icon and identity
 - `android/build.gradle`: application id `io.github.tech4newbs_store.kompaktmaps`. It installs

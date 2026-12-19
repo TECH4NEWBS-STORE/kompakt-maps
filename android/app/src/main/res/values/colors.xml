@@ -62,6 +62,8 @@
   <!-- Backgrounds -->
   <color name="bg_window">#FFEEEEEE</color>
   <color name="bg_primary">#FF000000</color>
+  <color name="bg_splash">#FFFFFFFF</color>
+  <bool name="splash_light_bars">true</bool>
   <color name="bg_cards">@android:color/white</color>
   <color name="bg_panel">@color/bg_window</color>
   <color name="notes_fade_start">#00FFFFFF</color>

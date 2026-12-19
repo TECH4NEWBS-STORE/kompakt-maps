@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="432" height="432">
   <rect width="108" height="108" fill="#FFFFFF"/>
-  <path fill="#000000" fill-rule="evenodd"
-    d="M54,24 C41.85,24 32,33.85 32,46 C32,61.5 54,84 54,84 C54,84 76,61.5 76,46 C76,33.85 66.15,24 54,24 Z
-       M54,37 A9,9 0 1 0 54,55 A9,9 0 1 0 54,37 Z"/>
+  <g fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M54,31 C44.6,31 37,38.6 37,48 C37,60 54,77 54,77 C54,77 71,60 71,48 C71,38.6 63.4,31 54,31 Z"/>
+    <circle cx="54" cy="48" r="6.5"/>
+  </g>
 </svg>

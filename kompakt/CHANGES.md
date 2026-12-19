@@ -39,8 +39,10 @@ are in the git history of the `kompakt` branch.
 ## Name, icon and identity
 - `android/build.gradle`: application id `io.github.tech4newbs_store.kompaktmaps`. It installs
   next to Organic Maps and never replaces it.
-- `android/libs/branding/**`: app name "Kompakt Maps" and a new map-pin logo, launcher icons and
-  splash icon (source: `kompakt/logo.svg`). The Organic Maps logos are removed.
+- `android/libs/branding/**`: app name "Kompakt Maps" and a new fine-line map-pin logo, launcher
+  icons and splash icon (source: `kompakt/logo.svg`). The Organic Maps logos are removed.
+- `android/app/ic_launcher-playstore.png`,
+  `android/app/src/fdroid/play/listings/en-US/graphics/icon/1.png`: store icons use the same logo.
 - `android/app/build.gradle`: feedback emails no longer go to Organic Maps' support addresses;
   the permission allow-list uses the new application id.
 - `android/settings.gradle`: project name "Kompakt Maps", which names the built APK files.
